@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-[#09081b] text-white antialiased;
+}
+
+/* Theme helpers to match the provided purple UI */
+.jp-bg {
+  background:
+    radial-gradient(1200px 800px at 15% 10%, rgba(168, 130, 255, 0.35), transparent 60%),
+    radial-gradient(900px 600px at 85% 35%, rgba(92, 228, 255, 0.18), transparent 55%),
+    radial-gradient(700px 500px at 65% 90%, rgba(255, 122, 198, 0.12), transparent 60%),
+    linear-gradient(180deg, #0b0a22 0%, #07061a 100%);
+}
+
+.jp-panel {
+  @apply rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-[0_12px_40px_rgba(0,0,0,0.45)];
+}
+
+.jp-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium
+    transition duration-200 ease-out;
+}
+
+.jp-btn-primary {
+  @apply jp-btn bg-violet-500/90 hover:bg-violet-500 text-white shadow-[0_10px_30px_rgba(139,92,246,0.35)];
+}
+
+.jp-btn-ghost {
+  @apply jp-btn bg-white/5 hover:bg-white/10 border border-white/10;
+}
